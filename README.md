@@ -81,6 +81,21 @@ before claiming victory. The single most valuable thing you can build to make
 the discipline real is a pair of wrappers — `.auto/measure.sh` that emits real
 `METRIC` lines and `.auto/profile.sh` that writes a real profiler report.
 
+## Acknowledgements
+
+This skill stands on prior work in autonomous, no-human-in-the-loop research
+loops:
+
+- [auto-research](https://github.com/Dominic789654/auto-research) — the
+  pure-skill loop this edition is built on.
+- [autoresearch-cli](https://github.com/trotsky1997/autoresearch-cli) — a CLI
+  contract layer for Claude Code that enforces honest measurement, commits,
+  reverts, and bookkeeping for autonomous optimization research.
+- [Deli_AutoResearch](https://victorchen96.github.io/auto_research/framework.html)
+  — a protocol framework for long-horizon agent tasks, with the conventions for
+  state persistence, stall detection, and layered watchdogs that guard against
+  cognitive loops, stalling, and runtime fragility.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
